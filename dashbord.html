@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Finora | Painel principal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <h1>Finora</h1>
+    <button id="logout">Sair</button>
+  </header>
+
+  <main>
+    <div>
+      <section class="receber">
+        <input type="number" id="entrada" placeholder="Digite o valor de Entrada">
+        <button onclick="adicionarEntrada()">Adicionar entrada</button>
+      </section>
+      <section class="retirar">
+        <input type="number" id="saida" placeholder="Adicionar valor de saida">
+        <button onclick="adicionarSaida()">Adicionar Saida</button>
+      </section>
+    </div>
+    <section class="resumo">
+      <div>
+        <h3>Saldo</h3>
+        <p id="saldo">R$ 0,00</p>
+      </div>
+      <div>
+        <h3>Entradas</h3>
+        <p id="entradas">R$ 0,00</p>
+      </div>
+      <div>
+        <h3>Saídas</h3>
+        <p id="saidas">R$ 0,00</p>
+      </div>
+    </section>
+
+    <section class="grafico">
+      <h2>Resumo mensal</h2>
+      <canvas id="graficoresumo" width="180" height="180"></canvas>
+    </section>
+
+    <section class="transacoes">
+      <h2>Transações recentes</h2>
+      <ul id="listatrans"></ul>
+    </section>
+
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="script.js"></script>
+  
+</body>
+</html>

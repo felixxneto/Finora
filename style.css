@@ -1,0 +1,66 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f6f8;
+}
+
+header {
+  background-color: #034159;
+  color: white;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+main {
+  margin: 20px auto;
+  max-width: 500px;
+}
+
+input {
+  padding: 8px;
+  margin: 5px;
+  width: 200px;
+}
+
+button {
+  padding: 8px 12px;
+  cursor: pointer;
+  background-color: #F8C902;
+  color: white;
+  border: none;
+  border-radius: 5px;
+}
+
+button:hover {
+  background-color: #45a049;
+}
+
+.resumo {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 20px;
+}
+
+.grafico {
+  margin-top: 30px;
+}
+
+.transacoes {
+  margin-top: 30px;
+}
+
+.transacoes ul {
+  list-style: none;
+  padding: 0;
+}
+
+.transacoes li {
+  background: white;
+  margin: 5px 0;
+  padding: 10px;
+  border-radius: 8px;
+}
